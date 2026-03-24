@@ -1,0 +1,233 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #e8f4fd;
+  min-height: 100vh;
+  color: #1a1a2e;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+
+.search-bar {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 2px solid #b0d4f1;
+  border-radius: 12px;
+  font-size: 1rem;
+  outline: none;
+  background: white;
+  transition: border-color 0.2s;
+}
+
+.search-bar input:focus {
+  border-color: #3a86ff;
+}
+
+.search-bar button {
+  padding: 0.75rem 1rem;
+  background: #3a86ff;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.search-bar button:hover {
+  background: #265ecf;
+}
+
+
+.favoris {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.favoris p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.btn-favori {
+  padding: 0.4rem 0.8rem;
+  background: white;
+  border: 2px solid #f4c430;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.2s;
+}
+
+.btn-favori:hover {
+  background: #fff8dc;
+}
+
+.weather-card {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.card-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.card-header h2 {
+  margin: 0;
+}
+
+.btn-star {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn-star:hover {
+  transform: scale(1.2);
+}
+
+.temp {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #3a86ff;
+  margin: 0.5rem 0;
+}
+
+.desc {
+  font-size: 1.1rem;
+  color: #555;
+  text-transform: capitalize;
+  margin-bottom: 1.2rem;
+}
+
+.infos {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.btn-detail {
+  padding: 0.75rem 1.5rem;
+  background: #3a86ff;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-detail:hover {
+  background: #265ecf;
+}
+
+
+.btn-retour {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #3a86ff;
+  margin-bottom: 1rem;
+  padding: 0;
+}
+
+.btn-retour:hover {
+  text-decoration: underline;
+}
+
+.previsions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.carte-jour {
+  background: white;
+  border-radius: 16px;
+  padding: 1.2rem;
+  text-align: center;
+  flex: 1;
+  min-width: 100px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+}
+
+.jour-date {
+  font-size: 0.85rem;
+  color: #555;
+  margin-bottom: 0.5rem;
+  text-transform: capitalize;
+}
+
+.jour-temp {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #3a86ff;
+}
+
+.jour-desc {
+  font-size: 0.8rem;
+  color: #777;
+  text-transform: capitalize;
+  margin-top: 0.3rem;
+}
+
+
+.loader {
+  text-align: center;
+  padding: 2rem;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.erreur {
+  text-align: center;
+  color: #e63946;
+  padding: 1rem;
+  background: #ffe5e7;
+  border-radius: 12px;
+}
